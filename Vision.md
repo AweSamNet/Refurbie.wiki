@@ -7,7 +7,7 @@ Parts will be associated to a device model to facilitate future repairs of the s
 
 ### Device disassembly
 Each phase of a device disassembly can be marked with a picture of the device in its current state.  
-Markers can then be placed on the image to indicate where certain parts are located on this image.  This is meant to help the user keep track of where every piece should be located on reassembly. 
+While in edit mode of a phase step, markers can then be placed on the image to indicate where certain parts are located on this image.  This is meant to help the user keep track of where every piece should be located on reassembly.  When viewing a phase step, all markers related to the currently selected step will be highlighted on the image.  Clicking the marker will display an overlay of the marker if it is related to a part.  The overlay will contain the part image (if available) and any details.  Clicking outside the overlay will close the overlay.
 
 **Use Case 1:** A user wants to keep track of screws of varying sizes and their location on the device.  Since small screws can be hard to tell apart, each screw size can be entered as an individual part with respective quantities, and an optional image.  Since it can be difficult to remember where certain sized screws belong on the device, the user may then use customized markers to indicate where on the device's disassembly phase screws of each size belong, by placing a part's respective marker on the associated disassembly phase's image.
 
