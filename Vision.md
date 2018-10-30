@@ -56,7 +56,6 @@ A contact represents a person or entity that is associated to a device, either a
 | --- | :---: |
 | Id | ✔️ |
 | AssemblyPhaseId | ✔️ |
-| Title | ✔️ |
 | Instruction | ✔️ |
 
 **AssemblyPhaseStepMarker:** Markers on a phase image related to a step (and optionally a part)
