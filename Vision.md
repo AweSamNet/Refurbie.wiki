@@ -5,6 +5,15 @@ Devices can be entered into the system and subsequently set to a certain customi
 
 Parts will be associated to a device model to facilitate future repairs of the same device or devices of the same model.  Parts should be entered by name and part number with the option to associate notes (such as where this part can be purchased from) and an image.
 
+### Device disassembly
+Each phase of a device disassembly can be marked with a picture of the device in its current state.  
+Markers can then be placed on the image to indicate where certain parts are located on this image.  This is meant to help the user keep track of where every piece should be located on reassembly. 
+
+**Use Case 1:** A user wants to keep track of screws of varying sizes and their location on the device.  Since small screws can be hard to tell apart, each screw size can be entered as an individual part with respective quantities, and an optional image.  Since it can be difficult to remember where certain sized screws belong on the device, the user may then use customized markers to indicate where on the device's disassembly phase screws of each size belong, by placing a part's respective marker on the associated disassembly phase's image.
+
+### Contacts
+A contact represents a person or entity that is associated to a device, either as a point of origin (where the device came from) or as a recipient (where the device is/will be delivered)
+
 **Device**
 
 | Field Name | Required |
@@ -14,8 +23,8 @@ Parts will be associated to a device model to facilitate future repairs of the s
 | SerialNumber | ✔️ |
 | StatusId (lookup) | ✔️ |
 | Notes | |
-| ReceivedFrom | ✔️ |
-| DeliveredTo | |
+| ReceivedFrom (Contact Id) | ✔️ |
+| DeliveredTo (Contact Id) | |
 
 **DeviceModel**
 
@@ -69,14 +78,3 @@ Parts will be associated to a device model to facilitate future repairs of the s
 | Name | ✔️ |
 | Part Number | |
 | ImageUrl | |
-
-
-### Device disassembly
-Each phase of a device disassembly can be marked with a picture of the device in its current state.  
-Markers can then be placed on the image to indicate where certain parts are located on this image.  This is meant to help the user keep track of where every piece should be located on reassembly. 
-
-**Use Case 1:** A user wants to keep track of screws of varying sizes and their location on the device.  Since small screws can be hard to tell apart, each screw size can be entered as an individual part with respective quantities, and an optional image.  Since it can be difficult to remember where certain sized screws belong on the device, the user may then use customized markers to indicate where on the device's disassembly phase screws of each size belong, by placing a part's respective marker on the associated disassembly phase's image.
-
-### Contacts
-A contact represents a person or entity that is associated to a device, either as a point of origin (where the device came from) or as a recipient (where the device is/will be delivered)
-
