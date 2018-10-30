@@ -77,3 +77,9 @@ A contact represents a person or entity that is associated to a device, either a
 | Name | ✔️ |
 | Part Number | |
 | ImageUrl | |
+
+**Contact**
+| Field Name | Required |
+| --- | :---: |
+| Id | ✔️ |
+| Typical Contact Details | ✔️ |
