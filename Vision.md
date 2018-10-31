@@ -24,7 +24,7 @@ A contact represents a person or entity that is associated to a device, either a
 | StatusId (lookup) | ✔️ |
 | Notes | |
 | ReceivedFrom (Contact Id) | ✔️ |
-| DeliveredTo (Contact Id) | |
+| Recipient (Contact Id) | |
 
 **DeviceModel**
 
