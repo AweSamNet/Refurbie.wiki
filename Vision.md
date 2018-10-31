@@ -5,7 +5,7 @@ Devices can be entered into the system and subsequently set to a certain customi
 
 Parts will be associated to a device model to facilitate future repairs of the same device or devices of the same model.  Parts should be entered by name and part number with the option to associate notes (such as where this part can be purchased from) and an image.
 
-### Device disassembly
+### Device assembly
 Each phase of a device disassembly can be marked with a picture of the device in its current state.  
 While in edit mode of a phase step, markers can then be placed on the image to indicate where certain parts are located on this image.  This is meant to help the user keep track of where every piece should be located on reassembly.  When viewing a phase step, all markers related to the currently selected step will be highlighted on the image.  Clicking the marker will display an overlay of the marker if it is related to a part.  The overlay will contain the part image (if available) and any details.  Clicking outside the overlay will close the overlay.
 
