@@ -22,3 +22,4 @@ separated by an "Or"
 
 #### Select Existing Model
 
+When selecting an existing model, the user may enter a key phrase to search for.  A list of matching device models should auto populate and filter as the user continues to type.  The user may then select an existing device model
