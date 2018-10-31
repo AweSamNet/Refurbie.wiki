@@ -19,3 +19,6 @@ The first part of adding a device is to add or select an existing device model. 
 - "Add new model"
 
 separated by an "Or" 
+
+#### Select Existing Model
+
