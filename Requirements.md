@@ -20,20 +20,39 @@ The first part of adding a device is to add or select an existing device model. 
 
 separated by the text  "Or".
 
+If the user decides to enter a new model, they must click the "Add new model" button, which will direct them to the new
+model page.  
+
 #### Select Existing Model
 
-When selecting an existing model, the user may enter a key phrase to search for.  The results area will be located directly under the key phrase search text box and should only be visible when text is entered in the search.  The "Continue" button should be below the results area, disabled if no results and enabled if there is a selected model.  Search results will come from both public device models (flagged as public across all users) and private devices for the current user.  The search form should include a checkbox to show or hide public models.  If there are no results for text entered, the results area should show the text "No matches found".  If matches exist, a list of matching device models should auto populate and filter as the user continues to type.  The user may then select an existing device model and click the "Continue" button at the bottom of the form.
+When selecting an existing model, the user may enter a key phrase to search for.  The results area will be located directly under the key phrase search text box and should only be visible when text is entered in the search.  The "Continue" button should be below the results area, disabled if no results and enabled if there is a selected model.  Search results will come from both public device models (flagged as public across all users) and private devices for the current user.  The search form should include a checkbox to show or hide public models.  If there are no results for text entered, the results area should show the text "No matches found".  If matches exist, a list of matching device models should auto populate and filter as the user continues to type.  The user may then select an existing device model and click the "Continue" button at the bottom of the form to continue to the "Add New Device" page.
 
-#### Add New Model
+#### Add/Edit New Model
 
-If the user decides to enter a new model, they must click the "Add new model" button, which will direct them to the new
-model page.  The user may enter a new Model with the fields:
+The user may enter a new Model with the fields:
+ - Label: "Enter information about this device model.  Note that this is not specific to the device but only its model.  When saving a model publicly, only the information below will be visible and available for other users to use, as well as any associated assembly phases.  
  - Model Number (Required)
+ - Make/Brand (From configured Brands)
  - Device Type (From configured device types)
  - Notes
- - Public (checkbox)
- - Upload Image (1x empty)
+ - Make Private (checkbox)
+ - Upload Image (1x empty) (Optional UNLESS set to public)
+ - "Continue" button
+
+When a device model is 'Public', it allows other users to view only this device model and related assembly phases, steps, parts and markers, but not any work order details or transactional information.
+
+When a user selects an image to upload, the system will upload the image and save it to an image repository for this user (or publicly if public).  As soon as the image is selected to be uploaded, a new identical empty image selector should appear below the previous one.  As soon as an image is done uploading, the selection box should change to a text label link to the image and a "X" button signifying 'delete' should appear next to it with a tooltip of "Delete".  Deleting an image must both remove it from the form and also delete the uploaded file from the image repository.
+
+When finished, the user may click continue to continue to the "Device Model Assembly Phases" page.
+
+### Device Model Assembly Phases
+
+#### Add/Edit New Assembly Phase
+
+#### Adding a New Assembly Phase Step
+
+####
 
 
+### Add New Device
 
-When a user selects to upload an image, the system will upload the image and save it to an image repository for this user.  
