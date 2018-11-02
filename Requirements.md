@@ -55,7 +55,7 @@ An Assembly phase will have an image selector to upload the image as well as a t
 
 On the right side of the selected image There should be a box to contain the steps of this phase.  If there are no steps yet, the text "Please add some steps" should be displayed within it.  Beneath the steps box, there should be an "Add Step" button.  When the user clicks the "Add Step" button, the Assembly Phase Step form should replace the Step list.
 
-When the user clicks the pencil icon on an existing step, the Assembly Phase Step form should replace the Step list and should be populated with the details of the step.
+When the user clicks the edit icon on an existing step, the Assembly Phase Step form should replace the Step list and should be populated with the details of the step.
 
 When the user clicks and drags the reorder icon of an existing step, they can reposition the order of the step in relation to the others.
 
@@ -63,7 +63,16 @@ When the user clicks and drags the reorder icon of an existing step, they can re
 
 A "Step" is simply a single instruction to follow for a given Phase.  As such the user may write a description (instruction) for a step and may optionally continue to add markers for the step.
 
-The Step may also be linked to a part (e.g. a screw) or a set of parts (e.g. a screw and respective washer). 
+The Step may also be linked to a part (e.g. a screw) or a set of parts (e.g. a screw and respective washer).  The part selection area should have 2 sections, an area to list the linked parts, and an Add Part area.  
+
+Each part in the linked Parts section, should display a thumbnail of the part, the part name, an edit icon and a "x" delete icon.  The parts section should only show 3 parts maximum with scrolling enabled. 
+
+The part delete icon should prompt the user that the part will be removed from this step, while clicking the edit icon will open the Part dialog with the part details pre-populated. 
+
+Below the Parts list, there should be a button "Add Part".  Clicking this button should open the Add Part dialog, which will allow the user to search for a part, select a part already linked to this model, or add a new part. 
+
+
+
 
 #### Markers
 
