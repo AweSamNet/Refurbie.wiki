@@ -43,11 +43,21 @@ When a device model is 'Public', it allows other users to view only this device 
 
 When a user selects an image to upload, the system will upload the image and save it to an image repository for this user (or publicly if public).  As soon as the image is selected to be uploaded, a new identical empty image selector should appear below the previous one.  As soon as an image is done uploading, the selection box should change to a text label link to the image and a "X" button signifying 'delete' should appear next to it with a tooltip of "Delete".  Deleting an image must both remove it from the form and also delete the uploaded file from the image repository.
 
-When finished, the user may click continue to continue to the "Device Model Assembly Phases" page.
+When finished, the user may click "Continue" to continue to the "Device Model Assembly Phases" page.
 
 ### Device Model Assembly Phases
 
+An assembly phase is any phase of the device model's assembly which can be represented by a picture.  For example, In order to remove the bottom casing of a laptop, there may be various steps to take before the casing can be removed.  This is a phase that can be represent with an image of the laptop turned upside down with the case on.  The next phase might be what the laptop looks like with the case off, still upside down.  
+
 #### Assembly Phase
+
+An Assembly phase will have an image selector to upload the image as well as a text area to briefly describe the phase. When the user uploads an image, it should be saved in the image repository.  Once an image has been selected, it should be displayed beneath the image selector taking roughly half the content area.  When replacing the image for a phase, each time the image is replaced before clicking Save/Continue, the page should note all of the uploaded images that are not being used anymore, so that when the user saves the page these files can be removed from the image repository.
+
+On the right side of the selected image There should be a box to contain the steps of this phase.  If there are no steps yet, the text "Please add some steps" should be displayed within it.  Beneath the steps box, there should be an "Add Step" button.  When the user clicks the "Add Step" button, the Assembly Phase Step form should replace the Step list.
+
+When the user clicks the pencil icon on an existing step, the Assembly Phase Step form should replace the Step list and should be populated with the details of the step.
+
+When the user clicks and drags the hamburger icon of an existing step, they can reposition the order of the step in relation to the others.
 
 #### Assembly Phase Step
 
