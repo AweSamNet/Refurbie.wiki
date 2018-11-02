@@ -75,8 +75,15 @@ Below the Parts list, there should be a button "Add Part".  Clicking this button
 
 The Add Part dialog is broken into three sections: the search filter textbox, the results area and the "Add New Part" section.
 
-By default, the results area should be populated with any parts that are already associated to this device model so that the user can quickly select an existing part.  Once the user starts typing, the results area should be populated with/filtered to parts that match the search text. 
+By default, the results area should be populated with any parts that are already associated to this device model so that the user can quickly select an existing part.  Once the user starts typing, the results area should be populated with/filtered to parts that match the search text.  Parts already linked to this device model should appear that the top of the results list, while public and private unlinked parts should appear below.  Once the user clicks the "Add" button, the dialog should close and the part should be added to the Assembly Phase Step.
 
+If the user is unable to locate a pre-existing part, they may add a new one by clicking the "Add New Part" button.  The Add Part Dialog content should be replaced by an empty Part form.  Once complete, the user may click the "Add" button to close the dialog and have the new part added to the Assembly Phase Step's parts.
+
+#### Parts
+
+The Part form should consist of the Name, Part Number and the image selection controls.  If the form is in "Add" mode, the save button should have the text "Add Part".  If the form is in "Edit" mode, the button save should have the text "Save".
+
+Once an image has been selected, the uploaded image will be saved to the image repository. If the image has been changed from a previous one, the form should note all the unused images. On saving or on cancelling the part save, all unused images should be removed from the image repository.
 
 #### Markers
 
@@ -84,7 +91,6 @@ A Marker highlights a certain position on the phase image.
 
 The user can place one or many markers on an image by clicking on the image.  Clicking the image will add a resizable circle, with an "x" icon on the top right of the icon, a "transform" or "zoom" icon on the bottom right, and a drag handle icon on the top left.
 
-#### Parts
 
 ### Step 2: Add New Device
 
