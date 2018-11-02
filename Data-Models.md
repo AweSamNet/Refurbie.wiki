@@ -34,7 +34,7 @@
 | ImageUrl | |
 | Description | |
 
-**AssemblyPhaseStep: ** A step containing instructions
+**AssemblyPhaseStep:** A step containing instructions
 
 | Field Name | Required |
 | --- | :---: |
