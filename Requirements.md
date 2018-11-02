@@ -87,9 +87,11 @@ Once an image has been selected, the uploaded image will be saved to the image r
 
 #### Markers
 
-A Marker highlights a certain position on the phase image.  
+A Marker highlights a certain position on the phase image and is linked to an Assembly Phase Step.  
 
-The user can place one or many markers on an image by clicking on the image.  Clicking the image will add a resizable circle, with an "x" icon on the top right of the icon, a "transform" or "zoom" icon on the bottom right, and a drag handle icon on the top left.
+The user can place one or many markers on an image by selecting an existing step and clicking on the image.  In the event that a step is selected, all markers not related to the step will be cleared off the Phase image, and all markers associated to the selected step will be loaded onto the Phase image with the respective size and position.  
+
+Clicking the image will add a resizable circle (a marker), with an "x" icon on the top right of the icon, a "transform" or "zoom" icon on the bottom right, and a drag handle icon on the top left.
 
 
 ### Step 2: Add New Device
