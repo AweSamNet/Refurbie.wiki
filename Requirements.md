@@ -71,7 +71,9 @@ The part delete icon should prompt the user that the part will be removed from t
 
 Below the Parts list, there should be a button "Add Part".  Clicking this button should open the Add Part dialog, which will allow the user to search for a part, select a part already linked to this model, or add a new part. 
 
+#### Add Part Dialog
 
+The Add Part dialog is broken into three sections: the search filter textbox, the results area and the "Add New Part" section
 
 
 #### Markers
