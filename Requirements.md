@@ -57,11 +57,19 @@ On the right side of the selected image There should be a box to contain the ste
 
 When the user clicks the pencil icon on an existing step, the Assembly Phase Step form should replace the Step list and should be populated with the details of the step.
 
-When the user clicks and drags the hamburger icon of an existing step, they can reposition the order of the step in relation to the others.
+When the user clicks and drags the reorder icon of an existing step, they can reposition the order of the step in relation to the others.
 
 #### Assembly Phase Step
 
+A "Step" is simply a single instruction to follow for a given Phase.  As such the user may write a description (instruction) for a step and may optionally continue to add markers for the step.
+
+The Step may also be linked to a part (e.g. a screw) or a set of parts (e.g. a screw and respective washer). 
+
 #### Markers
+
+A Marker highlights a certain position on the phase image.  
+
+The user can place one or many markers on an image by clicking on the image.  Clicking the image will add a resizable circle, with an "x" icon on the top right of the icon, a "transform" or "zoom" icon on the bottom right, and a drag handle icon on the top left.
 
 #### Parts
 
