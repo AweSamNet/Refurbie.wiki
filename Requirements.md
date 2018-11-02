@@ -73,7 +73,9 @@ Below the Parts list, there should be a button "Add Part".  Clicking this button
 
 #### Add Part Dialog
 
-The Add Part dialog is broken into three sections: the search filter textbox, the results area and the "Add New Part" section
+The Add Part dialog is broken into three sections: the search filter textbox, the results area and the "Add New Part" section.
+
+By default, the results area should be populated with any parts that are already associated to this device model so that the user can quickly select an existing part.  Once the user starts typing, the results area should be populated with/filtered to parts that match the search text. 
 
 
 #### Markers
