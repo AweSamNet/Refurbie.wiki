@@ -45,7 +45,7 @@ When a user selects an image to upload, the system will upload the image and sav
 
 When finished, the user may click "Continue" to continue to the "Device Model Assembly Phases" page.
 
-### Device Model Assembly Phases
+#### Device Model Assembly Phases
 
 An assembly phase is any phase of the device model's assembly which can be represented by a picture.  For example, In order to remove the bottom casing of a laptop, there may be various steps to take before the casing can be removed.  This is a phase that can be represent with an image of the laptop turned upside down with the case on.  The next phase might be what the laptop looks like with the case off, still upside down.  
 
@@ -87,12 +87,17 @@ Once an image has been selected, the uploaded image will be saved to the image r
 
 #### Markers
 
-A Marker highlights a certain position on the phase image and is linked to an Assembly Phase Step.  
+A Marker highlights a certain position on the phase image in the form of a circle and is linked to an Assembly Phase Step.  
 
 The user can place one or many markers on an image by selecting an existing step and clicking on the image.  In the event that a step is selected, all markers not related to the step will be cleared off the Phase image, and all markers associated to the selected step will be loaded onto the Phase image with the respective size and position.  
 
-Clicking the image will add a resizable circle (a marker), with an "x" icon on the top right of the icon, a "transform" or "zoom" icon on the bottom right, and a drag handle icon on the top left.
+Clicking the image will add a resizable circle (a marker), with an "x" icon on the top right, a "transform" or "zoom" icon on the bottom right, and a "drag handle" icon on the top left of the Marker.
 
+The user may move the Marker to another position within the bounds of the Phase image by clicking and dragging a Marker's "drag handle" icon.  Releasing the drag handle sets the new position of the marker.  
+
+A marker may be enlarged or reduced in size by clicking and dragging the transform icon.  Releasing the icon will set the marker's size.
+
+A marker may  be removed by clicking the "x" icon of a marker. 
 
 ### Step 2: Add New Device
 
