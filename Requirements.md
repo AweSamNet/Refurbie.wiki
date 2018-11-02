@@ -27,10 +27,10 @@ model page.
 
 When selecting an existing model, the user may enter a key phrase to search for.  The results area will be located directly under the key phrase search text box and should only be visible when text is entered in the search.  The "Continue" button should be below the results area, disabled if no results and enabled if there is a selected model.  Search results will come from both public device models (flagged as public across all users) and private devices for the current user.  The search form should include a checkbox to show or hide public models.  If there are no results for text entered, the results area should show the text "No matches found".  If matches exist, a list of matching device models should auto populate and filter as the user continues to type.  The user may then select an existing device model and click the "Continue" button at the bottom of the form to continue to the "Add New Device" page.
 
-#### Add/Edit New Model
+#### Device Model
 
-The user may enter a new Model with the fields:
- - Label: "Enter information about this device model.  Note that this is not specific to the device but only its model.  When saving a model publicly, only the information below will be visible and available for other users to use, as well as any associated assembly phases.  
+The user may enter Model information with the fields:
+ - Label: "Enter information about this device model.  Note that this is not specific to the device but only its model.  When saving a model publicly, only the information below will be visible and available for other users to use, as well as any associated assembly phases.  No device specific information is shared."
  - Model Number (Required)
  - Make/Brand (From configured Brands)
  - Device Type (From configured device types)
@@ -47,12 +47,15 @@ When finished, the user may click continue to continue to the "Device Model Asse
 
 ### Device Model Assembly Phases
 
-#### Add/Edit New Assembly Phase
+#### Assembly Phase
 
-#### Adding a New Assembly Phase Step
+#### Assembly Phase Step
 
-####
+#### Markers
 
+#### Parts
 
-### Add New Device
+### Step 2: Add New Device
+
+#### Contacts
 
