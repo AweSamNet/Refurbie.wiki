@@ -59,6 +59,8 @@ When the user clicks the edit icon on an existing step, the Assembly Phase Step 
 
 When the user clicks and drags the reorder icon of an existing step, they can reposition the order of the step in relation to the others.
 
+When the user has completed all steps in the Assembly Phase, they may click the "Continue" button and continue to the Device form.
+
 #### Assembly Phase Step
 
 A "Step" is simply a single instruction to follow for a given Phase.  As such the user may write a description (instruction) for a step and may optionally continue to add markers for the step.
@@ -99,7 +101,13 @@ A marker may be enlarged or reduced in size by clicking and dragging the transfo
 
 A marker may  be removed by clicking the "x" icon of a marker. 
 
-### Step 2: Add New Device
+#### Public Device Models
+
+TBD
+
+### Step 2: Add or Edit Device
+
+The Device form is used to either add or update an existing device in the user's inventory.  This device is always private and is never shared across users as it contains information regarding the physical device versus just the information pertaining to this device's model.  This device should represent a Device that is either currently or has previously been in the user's possession.  
 
 #### Contacts
 
