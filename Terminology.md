@@ -1,5 +1,3 @@
-# Terminology
-
 ## Contact 
 A contact represents a person or entity that is associated to a device, either as a point of origin (where the device came from) or as a recipient (where the device is/will be delivered)
 
