@@ -3,7 +3,7 @@
 | Field Name | Required |
 | --- | :---: |
 | Id | ✔️ |
-| DeviceModelId | ✔️ |
+| DeviceModel | ✔️ |
 | SerialNumber | ✔️ |
 | StatusId (lookup) | ✔️ |
 | Notes | |
