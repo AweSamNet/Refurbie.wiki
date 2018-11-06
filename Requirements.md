@@ -8,13 +8,25 @@ Users can authenticate using either:
 
 A new page to manage devices will be added which can be navigated to from the main navigation.
 
+## Add or Edit Device
+
+The Device form is used to either add or update an existing device in the user's inventory.  This device is always private and is never shared across users as it contains information regarding the physical device versus just the information pertaining to this device's model.  This device should represent a Device that is either currently or has previously been in the user's possession.  
+
 ## Add a Device
 
 From the device page, there will be a button to add a new device.  This button will either be a "plus" icon or a button with the text "Add New".  Clicking the New button will start the process to enter device details in the following steps:
 
-### Step 1: Choose or Add Device Model
+Fields go here
 
-The first part of adding a device is to add or select an existing device model.  The page should display two separate sections: 
+# NEEDS FIXING ^
+
+## Device Models
+
+A new page to manage a user's Device Models will be added which can be navigated to from the main navigation.
+
+### Add or Edit Device Model
+
+ The page should display two separate sections: 
 - "Select existing model", with search textbox and a disabled "Continue" button
 - A button with the text "Add new model"
 
@@ -104,10 +116,6 @@ A marker may  be removed by clicking the "x" icon of a marker.
 #### Public Device Models
 
 TBD
-
-### Step 2: Add or Edit Device
-
-The Device form is used to either add or update an existing device in the user's inventory.  This device is always private and is never shared across users as it contains information regarding the physical device versus just the information pertaining to this device's model.  This device should represent a Device that is either currently or has previously been in the user's possession.  
 
 #### Contacts
 
