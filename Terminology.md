@@ -5,7 +5,10 @@ A contact represents a person or entity that is associated to a device, either a
 A device is an object to be refurbished.
 
 ## Operation
-An operation is group of steps that provides instruction on how to achieve [a desired outcome] (reword this).  An operation can have dependencies on other operations and/or can be a dependency to other operations.
+An operation can be an action or an ordered list of other operations to perform on a device.  Some examples:
 
-## Step
-A step is an action that can be performed on a device.  An example is "remove a screw".
+- Operation A: unscrew top right screw.
+- Operation B: unscrew top left screw.
+- Operation C: remove back plate.
+- Operation D: perform A, B, and then C.
+
