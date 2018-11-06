@@ -4,6 +4,9 @@ A contact represents a person or entity that is associated to a device, either a
 ## Device
 A device is an object to be refurbished.
 
+## Device Model
+A device model is a globally unique identifier for manufacturer's model.
+
 ## Operation
 An operation can be an action or an ordered list of other operations to perform on a device.  Some examples:
 
@@ -11,4 +14,3 @@ An operation can be an action or an ordered list of other operations to perform 
 - Operation B: unscrew top left screw.
 - Operation C: remove back plate.
 - Operation D: perform A, B, and then C.
-
