@@ -118,34 +118,9 @@ It may happen that a user would like to import steps from an existing operation 
 
 Example: 
 
-| Current | Targets | Result |
+| Current | Import Targets | Result |
 | ------- | ------- | ------ |
-| Remove Motherboard | 
-Remove HDD [x]
- - Remove Case [x]
-   - Remove screws
-   - Pop off case
- - Remove HDD screws [x]
- - Pull out harddrive [x]
- 
-Remove RAM [x]
- - Remove Case [ ]
-   - Remove screws
-   - Pop off case 
- - Pull tab [x]
- - Pull out RAM [x]
- 
-| Remove Motherboard
- - Remove Case
-   - Remove screws
-   - Pop off case
- - Remove HDD
-   - Remove HDD screws 
-   - Pull out harddrive 
- - Remove RAM
-   - Pull tab
-   - Pull out RAM
- |
+| Remove Motherboard | **Remove HDD** [✔️]<br> - Remove Case [✔️] <br>&nbsp;&nbsp;&nbsp;&nbsp;- Remove screws<br>&nbsp;&nbsp;&nbsp;&nbsp;- Pop off case<br> - Remove HDD screws [✔️]<br> - Pull out hard drive [✔️]<br><br>**Remove RAM** [✔️]<br> - Remove Case [ ]<br>&nbsp;&nbsp;&nbsp;&nbsp;- Remove screws<br>&nbsp;&nbsp;&nbsp;&nbsp;- Pop off case<br> - Pull tab [✔️]<br> - Pull out RAM [✔️]<br>| Remove Motherboard<br> - **Remove Case**<br>&nbsp;&nbsp;&nbsp;&nbsp;- Remove screws<br>&nbsp;&nbsp;&nbsp;&nbsp;- Pop off case<br> - **Remove HDD**<br>&nbsp;&nbsp;&nbsp;&nbsp;- Remove HDD screws<br>&nbsp;&nbsp;&nbsp;&nbsp;- Pull out hard drive<br> - **Remove RAM**<br>&nbsp;&nbsp;&nbsp;&nbsp;- Pull tab<br>&nbsp;&nbsp;&nbsp;&nbsp;- Pull out RAM|
 
 
 #### Contacts
