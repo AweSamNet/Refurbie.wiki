@@ -22,60 +22,59 @@ Fields go here
 
 ## Device Models
 
-A new page to manage a user's Device Models will be added which can be navigated to from the main navigation.
+Device models are globally configured.  While any user may submit a device model that does not already exist, users trying to add operations to a device models must select existing global device models.  Any device models that are submitted must be approved by a moderator.  A user may enter operations on a device model that is pending approval, but if the moderator decides that the linked device model is a duplicate, then the moderator may reject the model but link all existing operations to the original device model.
 
-### Add or Edit Device Model
+A new page to submit Device Models will be added which can be navigated to from the bottom main navigation via link "Submit new device model".
 
- The page should display two separate sections: 
-- "Select existing model", with search textbox and a disabled "Continue" button
-- A button with the text "Add new model"
+A user's device model submissions may be viewed via the "My Device Models Submissions" page along with notable statistics and status.
 
-separated by the text  "Or".
+### Submitting a Device Model
 
-If the user decides to enter a new model, they must click the "Add new model" button, which will direct them to the new
-model page.  
-
-#### Select Existing Model
-
-When selecting an existing model, the user may enter a key phrase to search for.  The results area will be located directly under the key phrase search text box and should only be visible when text is entered in the search.  The "Continue" button should be below the results area, disabled if no results and enabled if there is a selected model.  Search results will come from both public device models (flagged as public across all users) and private devices for the current user.  The search form should include a checkbox to show or hide public models.  If there are no results for text entered, the results area should show the text "No matches found".  If matches exist, a list of matching device models should auto populate and filter as the user continues to type.  The user may then select an existing device model and click the "Continue" button at the bottom of the form to continue to the "Add New Device" page.
-
-#### Device Model
-
-The user may enter Model information with the fields:
- - Label: "Enter information about this device model.  Note that this is not specific to the device but only its model.  When saving a model publicly, only the information below will be visible and available for other users to use, as well as any associated assembly phases.  No device specific information is shared."
+The user may submit Model information with the fields:
+ - Label: "Enter information about this device model.  Note that this is not specific to the device but only its model.  Note that once submitted, the information entered below will be visible and available for other users to use, as well as any associated Operations that are published publicly.  No device specific information is shared."
  - Model Number (Required)
  - Make/Brand (From configured Brands)
  - Device Type (From configured device types)
  - Notes
- - Make Private (checkbox)
- - Upload Image (1x empty) (Optional UNLESS set to public)
- - "Continue" button
+ - Upload Images (Required)
+ - "Submit Device Model" button
+ - "Submit and Add Operation" button
 
-When a device model is 'Public', it allows other users to view only this device model and related assembly phases, steps, parts and markers, but not any work order details or transactional information.
+When a device model is 'Public', it allows other users to view only this device model and related public Operations, parts and markers, but not any work order details or transactional information.
 
-When a user selects an image to upload, the system will upload the image and save it to an image repository for this user (or publicly if public).  As soon as the image is selected to be uploaded, a new identical empty image selector should appear below the previous one.  As soon as an image is done uploading, the selection box should change to a text label link to the image and a "X" button signifying 'delete' should appear next to it with a tooltip of "Delete".  Deleting an image must both remove it from the form and also delete the uploaded file from the image repository.
+When a user selects an image to upload, the system will upload the image and save it to an image repository.  As soon as the image is selected to be uploaded, a new identical empty image selector should appear below the previous one.  As soon as an image is done uploading, the selection box should change to a text label link to the image and a "X" button signifying 'delete' should appear next to it with a tooltip of "Delete".  Deleting an image must both remove it from the form and also delete the uploaded file from the image repository.
 
-When finished, the user may click "Continue" to continue to the "Device Model Assembly Phases" page.
+When finished, the user may click "Submit and Add Operation" to continue to the "Device Model Operations" page.  Otherwise the user may select the  "Submit Device Model" button to submit the new Device Model and return to the "My Device Model Submissions" page.
 
-#### Device Model Assembly Phases
+## Operations
 
-An assembly phase is any phase of the device model's assembly which can be represented by a picture.  For example, In order to remove the bottom casing of a laptop, there may be various steps to take before the casing can be removed.  This is a phase that can be represent with an image of the laptop turned upside down with the case on.  The next phase might be what the laptop looks like with the case off, still upside down.  
+See [definition](https://github.com/AweSamNet/Refurbie/wiki/Terminology#operation).
 
-#### Assembly Phase
+### Add or Edit Operation
 
-An Assembly phase will have an image selector to upload the image as well as a text area to briefly describe the phase. When the user uploads an image, it should be saved in the image repository.  Once an image has been selected, it should be displayed beneath the image selector taking roughly half the content area.  When replacing the image for a phase, each time the image is replaced before clicking Save/Continue, the page should note all of the uploaded images that are not being used anymore, so that when the user saves the page these files can be removed from the image repository.
+This page allows the user to search for an existing model to build an Operation for.  It should have the following controls: 
+- "Select existing model" search textbox 
+- a disabled "Continue" button
 
-On the right side of the selected image There should be a box to contain the steps of this phase.  If there are no steps yet, the text "Please add some steps" should be displayed within it.  Beneath the steps box, there should be an "Add Step" button.  When the user clicks the "Add Step" button, the Assembly Phase Step form should replace the Step list.
+#### Select Existing Model
 
-When the user clicks the edit icon on an existing step, the Assembly Phase Step form should replace the Step list and should be populated with the details of the step.
+When selecting an existing model, the user may enter a key phrase to search for.  The results area will be located directly under the key phrase search text box and should only be visible when text is entered in the search.  The "Continue" button should be below the results area, disabled if no results and enabled if there is a selected model.  Search results will come from both published device models (global across all users) and the current user's submitted devices pending approval.  The search form should include a checkbox to show or hide public models.  If there are no results for text entered, the results area should show the text "No matches found" and a hyperlink next to the disabled "Continue" button should read "If you cannot find your device model, try submitting a new one."  If matches exist, a list of matching device models should auto populate and filter as the user continues to type.  The user may then select an existing device model and click the "Continue" button at the bottom of the form to continue to the "Add New Operation" page.
+
+#### Operation
+
+An Operation will have an image selector to upload the image as well as a text area to briefly describe the Operation. When the user uploads an image, it should be saved in the image repository.  Once an image has been selected, it should be displayed beneath the image selector taking roughly half the content area.  When replacing the image for a Operation, each time the image is replaced before clicking Save/Continue, the page should note all of the uploaded images that are not being used anymore, so that when the user saves the page these files can be removed from the image repository.
+
+On the right side of the selected image There should be a box to contain the steps (child Operations) of this Operation.  If there are no steps yet, the text "Please add some steps" should be displayed within it.  Beneath the steps box, there should be an "Add Step" button.  When the user clicks the "Add Step" button, the Operation Step form should replace the Step list.
+
+When the user clicks the edit icon on an existing step, the Operation Step form should replace the Step list and should be populated with the details of the step.
 
 When the user clicks and drags the reorder icon of an existing step, they can reposition the order of the step in relation to the others.
 
-When the user has completed all steps in the Assembly Phase, they may click the "Continue" button and continue to the Device form.
+When the user has completed all steps in the Operation, they may click the "Continue" button and continue to the Device form.
 
-#### Assembly Phase Step
+#### Operation Step
 
-A "Step" is simply a single instruction to follow for a given Phase.  As such the user may write a description (instruction) for a step and may optionally continue to add markers for the step.
+A "Step" is simply a single instruction to follow for a given Operation.  As such the user may write a description (instruction) for a step and may optionally continue to add markers for the step.
 
 The Step may also be linked to a part (e.g. a screw) or a set of parts (e.g. a screw and respective washer).  The part selection area should have 2 sections, an area to list the linked parts, and an Add Part area.  
 
@@ -89,9 +88,9 @@ Below the Parts list, there should be a button "Add Part".  Clicking this button
 
 The Add Part dialog is broken into three sections: the search filter textbox, the results area and the "Add New Part" section.
 
-By default, the results area should be populated with any parts that are already associated to this device model so that the user can quickly select an existing part.  Once the user starts typing, the results area should be populated with/filtered to parts that match the search text.  Parts already linked to this device model should appear that the top of the results list, while public and private unlinked parts should appear below.  Once the user clicks the "Add" button, the dialog should close and the part should be added to the Assembly Phase Step.
+By default, the results area should be populated with any parts that are already associated to this device model so that the user can quickly select an existing part.  Once the user starts typing, the results area should be populated with/filtered to parts that match the search text.  Parts already linked to this device model should appear that the top of the results list, while public and private unlinked parts should appear below.  Once the user clicks the "Add" button, the dialog should close and the part should be added to the Operation Step.
 
-If the user is unable to locate a pre-existing part, they may add a new one by clicking the "Add New Part" button.  The Add Part Dialog content should be replaced by an empty Part form.  Once complete, the user may click the "Add" button to close the dialog and have the new part added to the Assembly Phase Step's parts.
+If the user is unable to locate a pre-existing part, they may add a new one by clicking the "Add New Part" button.  The Add Part Dialog content should be replaced by an empty Part form.  Once complete, the user may click the "Add" button to close the dialog and have the new part added to the Operation Step's parts.
 
 #### Parts
 
@@ -101,21 +100,53 @@ Once an image has been selected, the uploaded image will be saved to the image r
 
 #### Markers
 
-A Marker highlights a certain position on the phase image in the form of a circle and is linked to an Assembly Phase Step.  
+A Marker highlights a certain position on the Operation image in the form of a circle and is linked to an Operation Step.  
 
-The user can place one or many markers on an image by selecting an existing step and clicking on the image.  In the event that a step is selected, all markers not related to the step will be cleared off the Phase image, and all markers associated to the selected step will be loaded onto the Phase image with the respective size and position.  
+The user can place one or many markers on an image by selecting an existing step and clicking on the image.  In the event that a step is selected, all markers not related to the step will be cleared off the Operation image, and all markers associated to the selected step will be loaded onto the Operation image with the respective size and position.  
 
 Clicking the image will add a resizable circle (a marker), with an "x" icon on the top right, a "transform" or "zoom" icon on the bottom right, and a "drag handle" icon on the top left of the Marker.
 
-The user may move the Marker to another position within the bounds of the Phase image by clicking and dragging a Marker's "drag handle" icon.  Releasing the drag handle sets the new position of the marker.  
+The user may move the Marker to another position within the bounds of the Operation image by clicking and dragging a Marker's "drag handle" icon.  Releasing the drag handle sets the new position of the marker.  
 
 A marker may be enlarged or reduced in size by clicking and dragging the transform icon.  Releasing the icon will set the marker's size.
 
 A marker may  be removed by clicking the "x" icon of a marker. 
 
-#### Public Device Models
+#### Importing Operations into another Operation
 
-TBD
+It may happen that a user would like to import steps from an existing operation (the Target) into the operation they are editing (Current).  In this case the user will be allowed to search for an existing operation for the same device model and ultimately copy all or some of the steps into the current Operation.  When a target Operation is selected to be imported, the user may then select or unselect any operations and steps that are included in the target Operation, to have them imported into the current Operation or to be ignored.  All child Operations of the target will be imported into the current Operation as a sibling to the target Operation instead of a child.
+
+Example: 
+
+| Current | Targets | Result |
+| ------- | ------- | ------ |
+| Remove Motherboard | 
+Remove HDD [x]
+ - Remove Case [x]
+   - Remove screws
+   - Pop off case
+ - Remove HDD screws [x]
+ - Pull out harddrive [x]
+ 
+Remove RAM [x]
+ - Remove Case [ ]
+   - Remove screws
+   - Pop off case 
+ - Pull tab [x]
+ - Pull out RAM [x]
+ 
+| Remove Motherboard
+ - Remove Case
+   - Remove screws
+   - Pop off case
+ - Remove HDD
+   - Remove HDD screws 
+   - Pull out harddrive 
+ - Remove RAM
+   - Pull tab
+   - Pull out RAM
+ |
+
 
 #### Contacts
 
