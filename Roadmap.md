@@ -1,7 +1,7 @@
 # Roadmap
 This page is a work in progress.
 
-## Phase 1
+## Phase 1 ✔️ 
 Project vision, business requirements, and road map
 
 ## Phase 2
