@@ -140,7 +140,7 @@ Once an image has been selected, the uploaded image will be saved to the image r
 
 ### Markers
 
-A Marker highlights a certain position on the Operation image in the form of a circle and is linked to an Operation Step.  
+See [definition](https://github.com/AweSamNet/Refurbie/wiki/Terminology#marker).  
 
 The user can place one or many markers on an image by selecting an existing step and clicking on the image.  In the event that a step is selected, all markers not related to the step will be cleared off the Operation image, and all markers associated to the selected step will be loaded onto the Operation image with the respective size and position.  
 
