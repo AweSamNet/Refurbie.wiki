@@ -17,3 +17,6 @@ An operation can be an action or an ordered list of other operations to perform 
 
 ## Operation Step (Sub-Operation)
 A "Step" is an instruction or a series of instructions (another operation) to follow for a given parent Operation.
+
+## Marker
+A Marker highlights a certain position on an Operation image in the form of a circle and is linked to an Operation Step.  It helps indicate an area that pertains to the step.
