@@ -14,3 +14,6 @@ An operation can be an action or an ordered list of other operations to perform 
 - Operation B: unscrew top left screw.
 - Operation C: remove back plate.
 - Operation D: perform A, B, and then C.
+
+## Operation Step (Sub-Operation)
+A "Step" is an instruction or a series of instructions (another operation) to follow for a given parent Operation.
