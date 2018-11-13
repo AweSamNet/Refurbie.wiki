@@ -196,6 +196,7 @@ If a selected step has markers linked to it, these markers should be drawn on to
 If a step has a part associated to it, the part should be displayed on the step node as a thumbnail.  Hovering over the thumbnail should display the part information and a larger version of the part image.
 
 # Contacts
+See [definition](https://github.com/AweSamNet/Refurbie/wiki/Terminology#contact).
 
 A new page is required to manage a users Contacts.  This page will show a list of all Contacts that this user has created with limited information.  At the top of the page, there should be a "Add Contact" button which opens the "Add Contact" form.  
 
