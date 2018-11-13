@@ -6,6 +6,8 @@ Users can authenticate using either:
 
 # Devices
 
+See [definition](https://github.com/AweSamNet/Refurbie/wiki/Terminology#device).
+
 A new page to manage devices will be added which can be navigated to from the main navigation.  This page will list devices that currently belong to the user as well as devices that are no longer in the user's possession (determined by the Device's Recipient field) in two separate sections.  
 
 Above the device lists, there should be a button "Add New" which opens the "Add New Device" form.
@@ -43,7 +45,9 @@ Status chips allows a user to associate various statuses to a device.  For examp
 
 # Device Models
 
-Device models are globally configured.  While any user may submit a device model that does not already exist, users trying to add operations to a device models must select existing global device models.  Any device models that are submitted must be approved by a moderator.  A user may enter operations on a device model that is pending approval, but if the moderator decides that the linked device model is a duplicate, then the moderator may reject the model but link all existing operations to the original device model.
+See [definition](https://github.com/AweSamNet/Refurbie/wiki/Terminology#device-model).
+
+Device models are globally configured.  While any user may submit a device model that does not already exist, users trying to add operations must select an existing device models.  Any device models that are submitted must be approved by a moderator.  A user may enter operations on a device model that is pending approval, but if the moderator decides that the linked device model is a duplicate, then the moderator may reject the model but link all existing operations to the original device model.
 
 A new page to submit Device Models will be added which can be navigated to from the bottom main navigation via link "Submit new device model".
 
@@ -108,8 +112,9 @@ When the user clicks and drags the reorder icon of an existing step, they can re
 When the user has completed all steps in the Operation, they may click the "Continue" button and continue to the Device form.
 
 ### Operation Step (Child Operation)
+See [definition](https://github.com/AweSamNet/Refurbie/wiki/Terminology#operation-step-sub-operation).
 
-A "Step" is simply an instruction or a series of instructions (another operation) to follow for a given Operation.  As such the user may write a description (instruction) for a step, add an image to represent the step and may optionally continue to add markers for the step.
+The user may write a description (instruction) for a step, add an image to represent the step and may optionally continue to add markers for the step.
 
 The Step may also be linked to a part (e.g. a screw) or a set of parts (e.g. a screw and respective washer).  The part selection area should have 2 sections, an area to list the linked parts, and an Add Part area.  
 
